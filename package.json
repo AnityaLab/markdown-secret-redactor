@@ -1,0 +1,26 @@
+{
+  "name": "markdown-secret-redactor",
+  "version": "1.0.0",
+  "description": "Scan, mask, and redact plaintext API keys, tokens, and PII locally before sharing notes or pasting into AI assistants.",
+  "main": "main.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test ../tests/*.test.mjs"
+  },
+  "keywords": [
+    "markdown",
+    "security",
+    "privacy",
+    "pii",
+    "secrets",
+    "redactor",
+    "offline"
+  ],
+  "author": "AnityaLab (Zhiyang Guo / 无常)",
+  "homepage": "https://anitya.fun",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AnityaLab/markdown-secret-redactor.git"
+  },
+  "license": "MIT"
+}

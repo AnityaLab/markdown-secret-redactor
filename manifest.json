@@ -1,0 +1,11 @@
+{
+  "id": "markdown-secret-redactor",
+  "name": "Markdown Secret Redactor",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Scan, mask, and redact plaintext API keys, tokens, and PII locally before sharing notes or pasting into AI assistants.",
+  "author": "AnityaLab",
+  "authorUrl": "https://anitya.fun",
+  "fundingUrl": "https://anityalab.github.io/anitya-tools/pro.html",
+  "isDesktopOnly": false
+}

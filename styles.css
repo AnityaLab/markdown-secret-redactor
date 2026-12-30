@@ -1,0 +1,129 @@
+/* Markdown Secret Redactor — Scoped Styles (Desktop + Mobile Responsive) */
+
+.msr-modal {
+  max-width: 720px;
+}
+
+.msr-subtitle {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  margin-top: 0;
+}
+
+.msr-stats-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.msr-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: var(--font-ui-smaller);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.msr-badge-total {
+  background-color: var(--background-modifier-border);
+  color: var(--text-normal);
+}
+
+.msr-sev-critical {
+  background-color: rgba(220, 38, 38, 0.16);
+  color: var(--text-error);
+}
+
+.msr-sev-high {
+  background-color: rgba(234, 88, 12, 0.16);
+  color: var(--color-orange);
+}
+
+.msr-sev-medium {
+  background-color: rgba(202, 138, 4, 0.16);
+  color: var(--color-yellow);
+}
+
+.msr-sev-low {
+  background-color: rgba(37, 99, 235, 0.14);
+  color: var(--color-blue);
+}
+
+.msr-table-wrap {
+  max-height: 360px;
+  overflow: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+.msr-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-ui-small);
+}
+
+.msr-table th,
+.msr-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  vertical-align: middle;
+}
+
+.msr-table th {
+  position: sticky;
+  top: 0;
+  background-color: var(--background-secondary);
+  font-weight: 600;
+}
+
+.msr-clean-box {
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background-color: var(--background-secondary);
+  margin: 10px 0 14px;
+}
+
+.msr-warning-box {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--color-orange);
+  background-color: rgba(234, 88, 12, 0.08);
+  margin-bottom: 12px;
+  font-size: var(--font-ui-small);
+}
+
+.msr-confirm-list {
+  max-height: 260px;
+  overflow: auto;
+  padding-left: 18px;
+  margin: 10px 0 16px;
+}
+
+.msr-confirm-list li {
+  margin-bottom: 6px;
+}
+
+.msr-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.msr-pro-links {
+  margin: 8px 0 14px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background-color: var(--background-secondary);
+  font-size: var(--font-ui-small);
+}
+
+.msr-pro-links p {
+  margin: 4px 0;
+}
